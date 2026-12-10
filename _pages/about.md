@@ -22,9 +22,9 @@ The HKUST NLP Group is led by Professor Junxian He and focuses on natural langua
 
 ## Research Experience
 
-- **Research Intern, MINIMAX** (February 2025 – Present)
-- **Research Intern, Tencent WXG** (June 2024 – September 2024); advised by Zifei Shan.
-- **Research Intern, Shanghai AI Lab** (June 2023 – December 2023); advised by Prof. Yu Cheng.
+- **Research Intern, MINIMAX** (AI/technology company; February 2025 – Present)
+- **Research Intern, Tencent WXG** (division of Tencent; June 2024 – September 2024); advised by Zifei Shan at Tencent WXG.
+- **Research Intern, Shanghai AI Lab** (AI research laboratory; June 2023 – December 2023); advised by Prof. Yu Cheng at Shanghai AI Lab.
 
 ## Skills and Research Areas
 
@@ -55,29 +55,29 @@ The HKUST NLP Group is led by Professor Junxian He and focuses on natural langua
 3. **On the Universal Truthfulness Hyperplane Inside LLMs**
    - **Role:** First author
    - **Authors:** Shiqi Chen, Yu Cheng, Junxian He
-   - **Venue:** EMNLP 2024
+   - **Venue:** EMNLP 2024 (Conference on Empirical Methods in Natural Language Processing)
    - **Code repository:** Universal_Truthfulness_Hyperplane
 
 4. **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation**
    - **Role:** Co-author
    - **Authors:** Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He
-   - **Venue:** ICML 2024
+   - **Venue:** ICML 2024 (International Conference on Machine Learning)
 
 ### 2023
 
 5. **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models**
    - **Role:** Co-author
    - **Authors:** Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He
-   - **Venue:** NeurIPS 2023
+   - **Venue:** NeurIPS 2023 (Neural Information Processing Systems)
 
 6. **Composing Parameter-Efficient Modules with Arithmetic Operations**
    - **Role:** Co-author
    - **Authors:** Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He
-   - **Venue:** NeurIPS 2023
+   - **Venue:** NeurIPS 2023 (Neural Information Processing Systems)
 
 ## Contact
 
-- **Email:** [jliugi@connect.ust.hk](mailto:jliugi@connect.ust.hk)
+- **Email (HKUST):** [jliugi@connect.ust.hk](mailto:jliugi@connect.ust.hk)
 - **GitHub:** [Vicent0205](https://github.com/Vicent0205)
 - **Google Scholar:** [Google Scholar Profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate)
 - **X (Twitter):** @junteng88716710
