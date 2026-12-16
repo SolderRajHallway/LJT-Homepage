@@ -1,0 +1,38 @@
+name: Validate Site
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.1"
+          bundler-cache: true
+      - name: Build with Jekyll
+        run: bundle exec jekyll build
+      - name: Validate content
+        run: |
+          echo "--- Home page checks ---"
+          grep -q "Junteng Liu" _site/index.html && echo "OK: name on home"
+          grep -q "jliugi@connect.ust.hk" _site/index.html && echo "OK: email on home"
+          grep -q "SynLogic" _site/index.html && echo "OK: SynLogic on home"
+          grep -q "On the Universal Truthfulness Hyperplane Inside LLMs" _site/index.html && echo "OK: Truthfulness on home"
+          echo "--- Publications page checks ---"
+          grep -q "SynLogic" _site/publications/index.html && echo "OK: SynLogic on publications"
+          grep -q "On the Perception Bottleneck of VLMs for Chart Understanding" _site/publications/index.html && echo "OK: Perception on publications"
+          grep -q "In-Context Sharpness as Alerts" _site/publications/index.html && echo "OK: In-Context Sharpness on publications"
+          grep -q "C-Eval" _site/publications/index.html && echo "OK: C-Eval on publications"
+          grep -q "Composing Parameter-Efficient Modules with Arithmetic Operations" _site/publications/index.html && echo "OK: Composing on publications"
+          echo "--- Placeholder check ---"
+          if grep -R -I -l -E "Your Name|Your Sidebar Name|Paper Title Number|GitHub University" _site; then echo "PLACEHOLDERS FOUND"; else echo "No template placeholders found"; fi
+      - name: List generated pages
+        run: find _site -name "index.html" -o -name "*.html" | grep -v assets | sort | head -30
